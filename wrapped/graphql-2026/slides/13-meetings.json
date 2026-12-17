@@ -1,6 +1,5 @@
 {
   "type": "number",
-  "pre": "Stupendous.",
   "value": 100,
   "suffix": "+",
   "post": "working group meetings",
@@ -9,5 +8,5 @@
   "bg": "streakBottom",
   "cue": "hit",
   "energy": 3,
-  "source": "https://graphql.org/blog/2026-12-15-graphql-2026-wrapped/ (source: github.com/graphql/graphql.github.io src/pages/blog/2026-12-15-graphql-2026-wrapped.mdx) (\"more than 100 meetings were on the calendar this year, all of them open to anyone\"); \"Stupendous.\" is editorial"
+  "source": "https://graphql.org/blog/2026-12-15-graphql-2026-wrapped/ (source: github.com/graphql/graphql.github.io src/pages/blog/2026-12-15-graphql-2026-wrapped.mdx) (\"more than 100 meetings were on the calendar this year, all of them open to anyone\")"
 }

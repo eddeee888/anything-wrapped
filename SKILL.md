@@ -106,7 +106,7 @@ node "<this skill folder>/build.mjs" <project>
 
 ## Slide types
 
-Every slide takes `type`, plus optional `color` (a colour key or hex), `bg` (one effect or a list), `duration` (ms; `0` waits for a tap), `energy` (music, 0–4), `cue` (`riser` before a reveal, `hit` on it) and `source`. `\n` in text breaks the line.
+Every slide takes `type`, plus optional `color` (a colour key or hex), `bg` (one effect or a list), `duration` (ms; `0` waits for a tap), `energy` (music, 0–4), `cue` (`riser` before a reveal, `hit` on it) and `source`. `\n` in text breaks the line, and `**text**` makes it bold.
 
 | `type` | Fields (required in bold) |
 | --- | --- |

@@ -1,11 +1,11 @@
 {
   "type": "number",
-  "pre": "Bravo.",
   "value": 139,
   "post": "contributors",
   "color": "primaryLight",
   "bg": "streakBottom",
   "cue": "hit",
   "energy": 3,
-  "source": "https://graphql.org/blog/2026-12-15-graphql-2026-wrapped/ (source: github.com/graphql/graphql.github.io src/pages/blog/2026-12-15-graphql-2026-wrapped.mdx) (\"139 contributors\") (hero image alt text); \"Bravo.\" is editorial"
+  "source": "https://graphql.org/blog/2026-12-15-graphql-2026-wrapped/ (source: github.com/graphql/graphql.github.io src/pages/blog/2026-12-15-graphql-2026-wrapped.mdx) (\"139 contributors\") (hero image alt text). Per contributor: 2,142 / 139 = 15.4, rounded to \"about 15\"",
+  "sub": "Together they merged about **15** pull requests each."
 }
