@@ -20,6 +20,16 @@ const readJson = file => {
 
 const brand = readJson(join(dir, 'brand.json'));
 const style = existsSync(join(dir, 'style.json')) ? readJson(join(dir, 'style.json')) : {};
+
+// Every colour key is required, so no slide falls back to the template's grey defaults.
+const COLOR_KEYS = ['bg', 'ink', 'text', 'primary', 'primaryLight', 'primaryLighter', 'primaryDark', 'primaryDarker', 'accent', 'accentLight', 'accentDark'];
+const missing = COLOR_KEYS.filter(k => typeof brand.colors?.[k] !== 'string' || !brand.colors[k].trim());
+if (missing.length) fail(`brand.json: "colors" is missing ${missing.map(k => `"${k}"`).join(', ')}`);
+
+// Interface text overrides. Keep in step with the defaults in template.html.
+const LABEL_KEYS = ['start', 'next', 'back', 'sound', 'share', 'replay', 'close', 'saveHint', 'shareImage', 'personality'];
+const unknown = Object.keys(style.labels ?? {}).filter(k => !LABEL_KEYS.includes(k));
+if (unknown.length) fail(`style.json: unknown "labels" key ${unknown.map(k => `"${k}"`).join(', ')}. Use: ${LABEL_KEYS.join(', ')}`);
 const slidesDir = join(dir, 'slides');
 if (!existsSync(slidesDir)) fail(`missing ${slidesDir}`);
 const files = readdirSync(slidesDir).filter(f => f.endsWith('.json')).sort();

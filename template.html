@@ -8,7 +8,7 @@
 <!--__FONT_LINKS__-->
 <style>
 /*__FONT_FACES__*/
-:root{--bg:#1B1C17;--ink:#0E0F0B;--text:#FAFCF3;--p:#E10098;--pl:#FF99E0;--plr:#FFCCEF;--pd:#990069;--pdd:#660046;--s:#C3F655;--sl:#DBF6A2;--sd:#80BB02;
+:root{--bg:#1A1A1A;--ink:#0D0D0D;--text:#F2F2F2;--p:#8C8C8C;--pl:#B3B3B3;--plr:#D9D9D9;--pd:#595959;--pdd:#404040;--s:#A6A6A6;--sl:#CCCCCC;--sd:#737373;
   --sans:system-ui,sans-serif;--mono:ui-monospace,monospace;--r:0px}
 *{box-sizing:border-box;margin:0;padding:0;min-width:0}
 html,body{height:100%;background:#000;color:var(--text);font-family:var(--sans);overflow:hidden;-webkit-tap-highlight-color:transparent}
@@ -103,15 +103,15 @@ body{display:grid;place-items:center}
   <div id="slides"></div>
   <div class="segs" id="segs" hidden></div>
   <div class="top">
-    <button id="back" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button id="back"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
     <span class="tt" id="label"></span>
-    <button id="snd" aria-label="Sound on or off"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor" stroke="none"/><path id="sw" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg></button>
+    <button id="snd"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor" stroke="none"/><path id="sw" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg></button>
   </div>
   <div class="bottom">
-    <div class="nx"><span>Next</span><button class="next" id="nextBtn" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></button></div>
+    <div class="nx"><span id="nextTxt"></span><button class="next" id="nextBtn"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></button></div>
     <div class="prog" id="progLine"><i id="bar"></i></div>
   </div>
-  <div class="sheet" id="sheet"><img id="cardImg" alt="Share card"><p>Right-click or long-press the image to save it.</p><button class="btn gh" id="closeSheet">Close</button></div>
+  <div class="sheet" id="sheet"><img id="cardImg" alt=""><p id="saveTxt"></p><button class="btn gh" id="closeSheet"></button></div>
   <div class="grain" id="grain"></div>
 </main>
 <script id="data" type="application/json">__DATA__</script>
@@ -137,6 +137,11 @@ if (ST.reveal === 'rise') root.setProperty('--reveal', 'rise');
   for (let k = 0; k < img.data.length; k += 4) { img.data[k] = img.data[k + 1] = img.data[k + 2] = Math.random() * 255; img.data[k + 3] = 255; }
   g.putImageData(img, 0, 0); const gr = $('#grain'); gr.style.backgroundImage = `url(${cv.toDataURL()})`; gr.style.opacity = ST.grain ?? .22; }
 $('#label').textContent = B.label || '';
+/* interface text: English defaults, overridden by style.json "labels" */
+const L = Object.assign({ start: "Let's go", next: 'Next', back: 'Previous', sound: 'Sound on or off', share: 'Share this story', replay: 'Replay',
+  close: 'Close', saveHint: 'Right-click or long-press the image to save it.', shareImage: 'Share card', personality: 'Your personality' }, ST.labels);
+$('#nextTxt').textContent = L.next; $('#nextBtn').setAttribute('aria-label', L.next); $('#back').setAttribute('aria-label', L.back);
+$('#snd').setAttribute('aria-label', L.sound); $('#saveTxt').textContent = L.saveHint; $('#closeSheet').textContent = L.close; $('#cardImg').alt = L.shareImage;
 const col = k => !k ? '' : k.startsWith('#') ? k : VARS[k] ? `var(${VARS[k]})` : '';
 const cssv = k => getComputedStyle(document.documentElement).getPropertyValue(VARS[k]).trim();
 
@@ -251,7 +256,7 @@ const subl = (s, t = 1.4) => s ? `<div class="sub b" ${d(t)}>${txt(s)}</div>` : 
 /* slide types: each returns { html, enter? } */
 const TYPES = {
   cover: s => ({ html: `<div class="c"><div class="hx b" ${d(.2)}>${txt(s.title)}</div>${subl(s.sub, 1)}
-    <div class="b" style="--d:1.6s;margin-top:9cqw"><button class="btn" data-act="start">${txt(s.button || "Let's go")}</button></div>
+    <div class="b" style="--d:1.6s;margin-top:9cqw"><button class="btn" data-act="start">${txt(s.button || L.start)}</button></div>
     ${s.note ? `<div class="mono b" style="--d:2s;margin-top:6cqw;opacity:.5;color:var(--text)">${txt(s.note)}</div>` : ''}</div>` }),
   statement: s => ({ html: `<div class="c"><div class="hx b" style="--d:.1s;${s.size ? `font-size:${s.size}cqw` : ''}">${txt(s.title)}</div>${subl(s.sub, 1.2)}</div>` }),
   number: s => ({ html: `<div class="c">${s.visual === 'globe' ? `<div class="globe rise" ${d(.1)}></div>` : ''}
@@ -274,7 +279,7 @@ const TYPES = {
       <div class="obj" style="font-size:18cqw;right:30cqw;bottom:10cqh;--t:7.5s">${esc(sy[2] ?? '')}</div><div class="ball" style="width:9cqw;height:9cqw;left:46cqw;top:24cqh;--t:5s"></div></div>
       <div class="c"><div class="hx b" style="--d:.2s;font-size:9.4cqw">${txt(s.title)}</div>${subl(s.sub, 1.6)}</div>` }; },
   persona: s => ({ html: `<div class="c">${s.symbol ? `<div class="obj hero">${esc(s.symbol)}</div>` : ''}
-    <div class="mono b" style="--d:1.3s;text-transform:uppercase;letter-spacing:.08em;color:var(--text)">${txt(s.label || 'Your personality')}</div>
+    <div class="mono b" style="--d:1.3s;text-transform:uppercase;letter-spacing:.08em;color:var(--text)">${txt(s.label || L.personality)}</div>
     <div class="hx b" style="--d:1.5s;margin-top:2cqw">${txt(s.name)}</div>${subl(s.tagline, 2.2)}
     ${(s.code || []).length ? `<div class="code">${s.code.map((c, i) => `<div class="rise" ${d(2.6 + i * .15)}><b>${esc(c.letter)}</b><small>${esc(c.word)}</small></div>`).join('')}</div>` : ''}</div>` }),
   countdown: s => ({ html: `<div class="fx"><div class="wall">${Array.from({ length: 77 }, (_, i) => cover(s.covers[(i * 5 + (i >> 3)) % s.covers.length], i, 'tile')).join('')}</div></div>
@@ -285,11 +290,11 @@ const TYPES = {
       el._ts = spots.map((x, i) => setTimeout(() => { spots.forEach(z => z.classList.remove('show')); x.classList.add('show'); Sound.click(); }, 900 + i * 1350)); } }),
   covers: s => ({ html: `<div class="c topc"><div class="h b" style="--d:.1s;font-size:7cqw">${txt(s.title)}</div>
     <div class="list cl">${s.items.map((it, i) => `<div class="li rise" ${d(.4 + i * .18)}><span class="n">${i + 1}</span>${cover(it.cover || { title: it.name, sub: '' }, i, 'cov')}<span class="t"><b>${txt(it.name)}</b><small>${txt(it.detail)}</small></span></div>`).join('')}</div>
-    ${s.share ? `<div class="b" style="--d:1.6s;margin-top:6cqw"><button class="btn" data-act="share">Share this story</button></div>` : ''}</div>` }),
+    ${s.share ? `<div class="b" style="--d:1.6s;margin-top:6cqw"><button class="btn" data-act="share">${txt(L.share)}</button></div>` : ''}</div>` }),
   end: s => ({ html: `<div class="c">${s.pre ? `<div class="sub b" style="--d:.1s;margin:0">${txt(s.pre)}</div>` : ''}
     <div class="hx b" style="--d:1s;font-size:17cqw;margin-top:6cqw">${txt(s.title)}</div>
     ${s.sub ? `<div class="h b" style="--d:1.8s;color:var(--s);margin-top:4cqw">${txt(s.sub)}</div>` : ''}
-    <div class="row2 b" style="--d:2.4s">${SL.some(x => x.share) ? '<button class="btn" data-act="share">Share this story</button>' : ''}<button class="btn gh" data-act="replay">Replay</button></div></div>` }),
+    <div class="row2 b" style="--d:2.4s">${SL.some(x => x.share) ? `<button class="btn" data-act="share">${txt(L.share)}</button>` : ''}<button class="btn gh" data-act="replay">${txt(L.replay)}</button></div></div>` }),
 };
 
 /* share card from the slide marked "share": true */

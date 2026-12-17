@@ -86,7 +86,7 @@ node "<this skill folder>/build.mjs" <project>
 | --- | --- |
 | `label` | Title pill and page title, e.g. `"Acme Wrapped 2026"` |
 | `cardFooter` | Small line on the share card |
-| `colors` | `bg`, `ink` (darkest), `text`, `primary`, `primaryLight`, `primaryLighter`, `primaryDark`, `primaryDarker`, `accent`, `accentLight`, `accentDark` |
+| `colors` | All 11 required: `bg`, `ink` (darkest), `text`, `primary`, `primaryLight`, `primaryLighter`, `primaryDark`, `primaryDarker`, `accent`, `accentLight`, `accentDark` |
 | `fonts` | `display` and `mono`, each `{ family, google }` or `{ family, file, weight }` |
 | `radius` | Corner radius in px for covers and boxes |
 | `sources` | Where the values came from (not shown on the page) |
@@ -101,6 +101,7 @@ node "<this skill folder>/build.mjs" <project>
 | `grain` | Noise opacity, 0–0.4 |
 | `tempo` | Music BPM; `music: false` turns music off |
 | `duration` | Default ms per slide |
+| `labels` | Optional interface text, for another language or wording: `start`, `next`, `back`, `sound`, `share`, `replay`, `close`, `saveHint`, `shareImage`, `personality`. Missing keys stay English |
 | `source`, `notes` | What the style was taken from, and what you saw (not shown on the page) |
 
 ## Slide types
