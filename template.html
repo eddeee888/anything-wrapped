@@ -35,6 +35,7 @@ body{display:grid;place-items:center}
 .h{font-weight:800;font-size:8.4cqw;line-height:1.05;letter-spacing:-.01em}
 .hx{font-weight:800;font-size:11cqw;line-height:1;letter-spacing:-.02em}
 .sub{font-weight:400;font-size:4.2cqw;line-height:1.35;margin-top:3cqw;color:var(--text);opacity:.9}
+strong{font-weight:800}
 .num{font-weight:800;font-size:26cqw;line-height:.95;letter-spacing:-.04em;font-variant-numeric:tabular-nums;margin:3cqw 0}
 .mono{font:500 3cqw/1.3 var(--mono)}
 .b{opacity:0}
@@ -59,28 +60,29 @@ body{display:grid;place-items:center}
 .globe::before{content:"";position:absolute;inset:0;background-image:radial-gradient(var(--s) 22%,transparent 26%);background-size:3.4cqw 3.4cqw;opacity:.55;-webkit-mask:radial-gradient(circle at 40% 40%,#000 30%,transparent 72%);mask:radial-gradient(circle at 40% 40%,#000 30%,transparent 72%);animation:spinx 14s linear infinite}
 @keyframes spinx{to{background-position:68cqw 0}}
 /* odometer */
-.odo{display:inline-block;height:1.1em;overflow:hidden;vertical-align:bottom}
+.odo{display:inline-block;height:1.4em;overflow:hidden;vertical-align:bottom}
 .odo span{display:block;transition:transform 1.4s cubic-bezier(.6,0,.2,1)}
-.odo span b{display:block;height:1.1em;line-height:1.1em;font-weight:inherit;white-space:nowrap}
+.odo span b{display:block;height:1.4em;line-height:1.4em;font-weight:inherit;white-space:nowrap}
 /* lists */
 .list{width:100%;text-align:left;margin-top:5cqw;border-top:.3cqw solid currentColor}
 .li{display:flex;align-items:center;gap:3.4cqw;padding:3.2cqw 0;border-bottom:.3cqw solid color-mix(in srgb,currentColor 45%,transparent)}
 .li .n{font-size:4.4cqw;width:4cqw}
-.li .t{flex:1}.li .t b{display:block;font-weight:800;font-size:7cqw;line-height:1.05;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.li .t small{font-size:3.4cqw;opacity:.85}.li .v{font-size:3.6cqw;opacity:.9}
+.li .t{flex:1}.li .t b{display:block;font-weight:800;font-size:7cqw;line-height:1.22;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.li .t small{display:block;margin-top:.8cqw;font-size:3.4cqw;line-height:1.2;opacity:.85}.li .v{font-size:3.6cqw;opacity:.9}
 .li.big .t b{font-size:9cqw}
 .list.cl{border:0}.list.cl .li{border:0;padding:1.6cqw 0}.list.cl .t b{font-size:6cqw}
 .cov{width:17cqw;height:17cqw;flex:none;font-size:3.4cqw}
 /* covers */
 .cv{position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:8%;font-weight:800;line-height:.9;letter-spacing:-.03em;border-radius:var(--r)}
-.cv em{font:500 .42em/1.1 var(--mono);font-style:normal;letter-spacing:0;opacity:.8}
+.cv span{display:block;white-space:nowrap;line-height:1.15}
+.cv em{display:block;margin-top:.45em;font:500 .42em/1.2 var(--mono);font-style:normal;letter-spacing:0;opacity:.8}
 .wall{position:absolute;inset:-6%;display:grid;grid-template-columns:repeat(7,1fr);gap:2.6cqw;padding:2cqw}
 .wall .cv{aspect-ratio:1;font-size:3.4cqw;opacity:.12;transition:opacity .6s}
 .wall .cv.lit{opacity:1}
 .spot{position:absolute;left:50%;top:46%;width:52cqw;height:52cqw;translate:-50% -50%;font-size:10cqw;z-index:6;opacity:0;transform:scale(.6);transition:opacity .5s,transform .7s cubic-bezier(.2,1.3,.4,1);box-shadow:0 4cqw 14cqw rgba(0,0,0,.7)}
 .spot.show{opacity:1;transform:none}
 /* objects */
-.obj{position:absolute;font-weight:800;line-height:1;background:linear-gradient(140deg,#fff,var(--pl) 20%,var(--p) 45%,var(--sd) 70%,var(--s));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 2cqw 4cqw color-mix(in srgb,var(--p) 45%,transparent));animation:float var(--t,7s) ease-in-out infinite}
+.obj{position:absolute;font-weight:800;line-height:1;padding:0 .04em .14em;background:linear-gradient(140deg,#fff,var(--pl) 20%,var(--p) 45%,var(--sd) 70%,var(--s));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 2cqw 4cqw color-mix(in srgb,var(--p) 45%,transparent));animation:float var(--t,7s) ease-in-out infinite}
 .ball{position:absolute;border-radius:50%;background:radial-gradient(circle at 32% 28%,#fff,var(--pl) 18%,var(--p) 45%,var(--pdd) 80%);box-shadow:0 2cqw 6cqw rgba(0,0,0,.6);animation:float var(--t,8s) ease-in-out infinite}
 .ball.g{background:radial-gradient(circle at 32% 28%,#fff,var(--sl) 18%,var(--s) 45%,var(--sd) 80%)}
 @keyframes float{50%{transform:translateY(-4cqw) rotate(8deg)}}
@@ -90,12 +92,51 @@ body{display:grid;place-items:center}
 .code{display:flex;gap:2cqw;margin-top:5cqw;flex-wrap:wrap;justify-content:center}.code div{border:.3cqw solid currentColor;border-radius:var(--r);padding:2.4cqw 3cqw;min-width:15cqw}.code b{display:block;font-size:8cqw;font-weight:800}.code small{font:500 2.3cqw/1 var(--mono);text-transform:uppercase}
 .btn{all:unset;pointer-events:auto;cursor:pointer;background:var(--text);color:var(--ink);font-weight:700;font-size:4cqw;padding:3.4cqw 7cqw;border-radius:99px;position:relative;z-index:35;display:inline-block}
 .btn.gh{background:transparent;color:var(--text);border:.3cqw solid color-mix(in srgb,var(--text) 60%,transparent)}
+/* pack: a foil trading-card pack shakes, tears open and deals its cards, which then settle into a grid */
+.pkw{position:absolute;inset:0;display:grid;place-items:center;overflow:hidden}.pkw>*{grid-area:1/1}
+.pk{width:60cqw;height:86cqw;position:relative;opacity:0;filter:drop-shadow(0 4cqw 10cqw rgba(0,0,0,.6))}
+.on .pk{animation:pkin .8s cubic-bezier(.2,1.2,.3,1) both,pkshake .5s .9s ease-in-out,pkout .7s 1.9s cubic-bezier(.5,0,.8,.4) forwards}
+.pk-top,.pk-body{position:absolute;left:0;right:0;color:var(--ink);overflow:hidden;
+  background:repeating-linear-gradient(100deg,rgba(255,255,255,.22) 0 1.5%,transparent 1.5% 4%),linear-gradient(125deg,var(--plr),var(--sl) 28%,var(--text) 48%,var(--pl) 68%,var(--s))}
+.pk-top{top:0;height:7cqw;border-radius:var(--r) var(--r) 0 0;clip-path:polygon(0 0,100% 0,100% 70%,95% 100%,90% 70%,85% 100%,80% 70%,75% 100%,70% 70%,65% 100%,60% 70%,55% 100%,50% 70%,45% 100%,40% 70%,35% 100%,30% 70%,25% 100%,20% 70%,15% 100%,10% 70%,5% 100%,0 70%);
+  box-shadow:inset 0 -2cqw 0 -1cqw rgba(0,0,0,.08)}
+.on .pk-top{animation:pktear .6s 1.5s cubic-bezier(.3,0,.6,1) forwards}
+.pk-body{top:5.2cqw;bottom:0;border-radius:0 0 var(--r) var(--r);padding:8cqw 9cqw 6cqw 5cqw;display:flex;flex-direction:column;justify-content:space-between;text-align:left}
+.pk-body::after,.tc-in::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.35) 48%,transparent 60%) 0 0/300% 100%;animation:sheen 3.2s ease-in-out infinite}
+.pk-title{font-weight:800;font-size:12.5cqw;line-height:.92;letter-spacing:-.04em}
+.pk-foot{display:flex;justify-content:space-between;font:700 2.6cqw/1 var(--mono);text-transform:uppercase;letter-spacing:.04em}
+.pk-side,.tc-side{position:absolute;right:2.4cqw;top:5cqw;writing-mode:vertical-rl;font:700 2.6cqw/1 var(--mono);text-transform:uppercase;letter-spacing:.12em}
+.pk-sub{align-self:end;margin-bottom:30cqw;opacity:0}.on .pk-sub{animation:pkblip 1.7s .5s both}
+.tc{width:60cqw;aspect-ratio:.7;position:relative;padding:1.2cqw;border-radius:var(--r);text-align:left;
+  background:conic-gradient(from 200deg,var(--pl),var(--s),var(--text),var(--p),var(--sl),var(--pl));box-shadow:0 4cqw 12cqw rgba(0,0,0,.6);
+  transform:translate(var(--x),var(--y)) scale(var(--sc)) rotate(var(--rot))}
+.on .tc{animation:tcdeal var(--life) var(--t) cubic-bezier(.3,.8,.3,1) both}
+.tc-in{position:relative;height:100%;overflow:hidden;border-radius:var(--r);padding:5cqw 4cqw 4.4cqw;display:flex;flex-direction:column;color:var(--text);
+  background:radial-gradient(circle at 30% 0%,var(--p),transparent 60%),linear-gradient(170deg,var(--pd),var(--pdd) 45%,var(--ink))}
+.tc-ph{width:36cqw;aspect-ratio:1;border-radius:50%;padding:1cqw;background:conic-gradient(from 20deg,var(--s),var(--text),var(--pl),var(--s))}
+.tc-ph img,.tc-ph span{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;object-fit:cover;font-weight:800;font-size:18cqw;color:var(--text);
+  background:radial-gradient(circle at 35% 30%,var(--pl),var(--p) 55%,var(--pdd))}
+.tc-name{margin-top:auto;font-weight:800;line-height:1.05;letter-spacing:-.03em}
+.tc-det{font:500 2.6cqw/1.3 var(--mono);text-transform:uppercase;letter-spacing:.04em;opacity:.75;margin-top:.8cqw}
+.tc-stats{display:flex;gap:7cqw;margin-top:3cqw;padding-top:2.4cqw;border-top:.3cqw solid color-mix(in srgb,var(--text) 35%,transparent)}
+.tc-stats small{display:block;font:500 2.2cqw/1.3 var(--mono);text-transform:uppercase;opacity:.7}.tc-stats b{font-size:5cqw;font-weight:800;line-height:1.2}
+.pk-out{align-self:start;margin-top:26cqw;padding:0 8cqw;text-align:center}.on .pk-out{animation:pkfade .8s var(--end) both}
+.held .on .pkw,.held .on .pkw *,.held .on .pkw *::after{animation-play-state:paused}
+@keyframes pkin{from{opacity:0;transform:scale(.5) rotate(-8deg)}to{opacity:1;transform:none}}
+@keyframes pkshake{0%,100%{transform:none}20%{transform:rotate(-3deg)}40%{transform:rotate(3deg)}60%{transform:rotate(-2deg)}80%{transform:rotate(2deg)}}
+@keyframes pkout{from{opacity:1;transform:none}to{opacity:0;transform:translateY(45cqh) scale(.9)}}
+@keyframes pktear{to{transform:translate(28cqw,-30cqh) rotate(24deg);opacity:0}}
+@keyframes pkblip{0%{opacity:0}20%,75%{opacity:.9}100%{opacity:0}}
+@keyframes pkfade{from{opacity:0;transform:translateY(3cqw)}to{opacity:1;transform:none}}
+@keyframes sheen{0%{background-position:100% 0}60%,100%{background-position:0 0}}
+@keyframes tcdeal{0%{opacity:0;transform:translateY(55cqh) scale(.6) rotate(-6deg)}16%{opacity:1;transform:none}78%{opacity:1;transform:translateY(-1.5cqw) rotate(1deg)}
+  100%{opacity:1;transform:translate(var(--x),var(--y)) scale(var(--sc)) rotate(var(--rot))}}
 .row2{display:flex;gap:3cqw;margin-top:7cqw;justify-content:center;flex-wrap:wrap}
 .sheet{position:absolute;inset:0;z-index:60;background:rgba(0,0,0,.6);backdrop-filter:blur(12px);display:none;flex-direction:column;align-items:center;justify-content:center;gap:4cqw;padding:10cqw}
 .sheet.open{display:flex}.sheet img{max-height:72%;max-width:100%;box-shadow:0 4cqw 12cqw #000}
 .sheet p{font:500 3cqw/1.4 var(--mono);opacity:.8;text-align:center}
 .held .prog i,.held .segs b{opacity:.4}
-@media (prefers-reduced-motion:reduce){.arc,.streak,.glow,.obj,.ball,.globe::before{animation:none!important}}
+@media (prefers-reduced-motion:reduce){.arc,.streak,.glow,.obj,.ball,.globe::before,.pkw *,.pkw *::after{animation:none!important}}
 </style>
 </head>
 <body>
@@ -120,7 +161,7 @@ body{display:grid;place-items:center}
 const { brand: B, style: ST, slides: SL } = JSON.parse(document.getElementById('data').textContent);
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const txt = s => esc(s).replace(/\n/g, '<br>');
+const txt = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\n/g, '<br>');
 const fmt = n => Math.round(n).toLocaleString('en-US');
 const MUTED = new URLSearchParams(location.search).has('mute');
 
@@ -245,7 +286,7 @@ const COVER_LOOKS = [
 ];
 const cover = (c, i, cls = '') => { const [bg, fg] = COVER_LOOKS[i % COVER_LOOKS.length]; return `<div class="cv ${cls}" style="background:${bg};color:${fg}"><span>${txt(c.title)}</span><em>${txt(c.sub)}</em></div>`; };
 const odo = (words, id) => `<span class="odo" id="${id}"><span>${words.map(w => `<b>${txt(w)}</b>`).join('')}</span></span>`;
-const roll = (el, id, i) => { el.querySelector(`#${id} > span`).style.transform = `translateY(${-1.1 * i}em)`; };
+const roll = (el, id, i) => { el.querySelector(`#${id} > span`).style.transform = `translateY(${-1.4 * i}em)`; };
 function countTo(node, target, ms = 1600, wait = 300) { // eases out over ms, after wait
   if (!node) return; const from = performance.now() + wait; node.textContent = '0';
   const frame = now => { const p = Math.min(1, Math.max(0, (now - from) / ms)); node.textContent = fmt(target * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(frame); };
@@ -291,6 +332,20 @@ const TYPES = {
   covers: s => ({ html: `<div class="c topc"><div class="h b" style="--d:.1s;font-size:7cqw">${txt(s.title)}</div>
     <div class="list cl">${s.items.map((it, i) => `<div class="li rise" ${d(.4 + i * .18)}><span class="n">${i + 1}</span>${cover(it.cover || { title: it.name, sub: '' }, i, 'cov')}<span class="t"><b>${txt(it.name)}</b><small>${txt(it.detail)}</small></span></div>`).join('')}</div>
     ${s.share ? `<div class="b" style="--d:1.6s;margin-top:6cqw"><button class="btn" data-act="share">${txt(L.share)}</button></div>` : ''}</div>` }),
+  pack: s => { const N = s.cards.length, cols = N <= 2 ? N : N <= 4 ? 2 : 3, rows = Math.ceil(N / cols), gap = cols > 2 ? 23 : 33, sc = cols > 2 ? .36 : .5;
+    const t0 = 2, step = 2.2, life = 2.6, end = t0 + (N - 1) * step + life, tag = s.tag ?? B.label ?? '';
+    const deal = s.cards.map((c, i) => { const x = ((i % cols - (cols - 1) / 2) * gap).toFixed(1), y = ((Math.floor(i / cols) - (rows - 1) / 2) * (cols > 2 ? 33 : 46) + 8).toFixed(1);
+      const name = String(c.name ?? ''), L = Math.max(...name.split(/\s+/).map(w => w.length), 1);
+      return `<div class="tc" style="z-index:${i + 2};--x:${x}cqw;--y:${y}cqw;--sc:${sc};--rot:${i % 2 ? 3 : -3}deg;--t:${(t0 + i * step).toFixed(2)}s;--life:${life}s"><div class="tc-in">
+        <div class="tc-ph">${c.image ? `<img src="${esc(c.image)}" alt="${esc(name)}">` : `<span>${esc(name.trim()[0] || '?')}</span>`}</div>
+        <div class="tc-name" style="font-size:${(10.5 * Math.min(1, 7.5 / L)).toFixed(2)}cqw">${txt(name)}</div>${c.detail ? `<div class="tc-det">${txt(c.detail)}</div>` : ''}
+        ${(c.stats || []).length ? `<div class="tc-stats">${c.stats.map(st => `<div><small>${txt(st.label)}</small><b>${txt(st.value)}</b></div>`).join('')}</div>` : ''}
+        <div class="tc-side">${txt(tag)} · ${i + 1}/${N}</div></div></div>`; }).join('');
+    return { html: `<div class="pkw" style="--end:${end.toFixed(2)}s">
+      <div class="pk" style="z-index:${N + 3}"><div class="pk-top"></div><div class="pk-body"><div class="pk-title">${txt(s.title)}</div>
+        <div class="pk-foot"><span>${txt(s.label ?? 'Trading card pack')}</span><span>#1–${N}</span></div><div class="pk-side">${txt(tag)}</div></div></div>
+      ${s.sub ? `<div class="pk-sub sub">${txt(s.sub)}</div>` : ''}${deal}${s.outro ? `<div class="pk-out h">${txt(s.outro)}</div>` : ''}</div>`,
+      enter: el => { (el._ts || []).forEach(clearTimeout); el._ts = [1500, ...s.cards.map((_, i) => (t0 + i * step) * 1000 + 300)].map(ms => setTimeout(() => el.classList.contains('on') && Sound.click(), ms)); } }; },
   end: s => ({ html: `<div class="c">${s.pre ? `<div class="sub b" style="--d:.1s;margin:0">${txt(s.pre)}</div>` : ''}
     <div class="hx b" style="--d:1s;font-size:17cqw;margin-top:6cqw">${txt(s.title)}</div>
     ${s.sub ? `<div class="h b" style="--d:1.8s;color:var(--s);margin-top:4cqw">${txt(s.sub)}</div>` : ''}
@@ -325,6 +380,9 @@ async function card() {
 const S = SL.map(s => Object.assign({ duration: ST.duration || 6000, energy: 2 }, s, TYPES[s.type](s)));
 const host = $('#slides'), stage = $('#stage'), segs = $('#segs');
 host.innerHTML = S.map(s => `<section class="slide" style="color:${col(s.color) || 'var(--pl)'}">${fx(s.bg)}${s.html}</section>`).join('');
+// cover titles stay on one line and shrink until they fit their tile (ratios hold when the stage resizes, as sizes are in cqw)
+const fitCovers = () => host.querySelectorAll('.cv span').forEach(sp => { sp.style.fontSize = ''; const k = sp.clientWidth / sp.scrollWidth; if (k < 1) sp.style.fontSize = `${Math.floor(k * 100) / 100}em`; });
+fitCovers(); document.fonts?.ready.then(fitCovers);
 const cards = [...host.children];
 const segmented = ST.progress === 'segments';
 if (segmented) { segs.hidden = false; $('#progLine').style.visibility = 'hidden'; segs.innerHTML = S.map(() => '<i><b></b></i>').join(''); }

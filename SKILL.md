@@ -106,7 +106,7 @@ node "<this skill folder>/build.mjs" <project>
 
 ## Slide types
 
-Every slide takes `type`, plus optional `color` (a colour key or hex), `bg` (one effect or a list), `duration` (ms; `0` waits for a tap), `energy` (music, 0–4), `cue` (`riser` before a reveal, `hit` on it) and `source`. `\n` in text breaks the line.
+Every slide takes `type`, plus optional `color` (a colour key or hex), `bg` (one effect or a list), `duration` (ms; `0` waits for a tap), `energy` (music, 0–4), `cue` (`riser` before a reveal, `hit` on it) and `source`. `\n` in text breaks the line, and `**text**` makes it bold.
 
 | `type` | Fields (required in bold) |
 | --- | --- |
@@ -118,6 +118,7 @@ Every slide takes `type`, plus optional `color` (a colour key or hex), `bg` (one
 | `stack` | **items** `[{ value, label, color }]`, title |
 | `chemistry` | **title**, sub, symbols (3 characters that float) |
 | `persona` | **name**, label, tagline, symbol, code `[{ letter, word }]` |
-| `countdown` | **covers** `[{ title, sub }]`: a wall of tiles, then a spotlight on the first 5, last first |
+| `countdown` | **covers** `[{ title, sub }]`: a wall of tiles, then a spotlight on the first 5, last first. A cover title stays on one line and shrinks to fit; put `\n` in it to choose where it breaks |
 | `covers` | **title**, **items** `[{ name, detail, cover: { title, sub } }]`, share (`true` puts these on the share card), cardTitle |
+| `pack` | **title** (on the pack), **cards** `[{ name, detail, image, stats: [{ label, value }] }]`, label (pack footer, default "Trading card pack"), sub (shown while it shakes), tag (side text, default the brand label), outro (heading once the cards settle). The pack tears open and deals each card, then they settle into a grid; give it about `duration: 2500 + cards × 2200 + 3000`. `image` is a file in the project (embedded) or a URL; without one the card shows the name's first letter |
 | `end` | **title**, pre, sub. Shows Share (when a slide has `share`) and Replay |
