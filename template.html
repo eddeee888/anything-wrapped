@@ -74,8 +74,8 @@ strong{font-weight:800}
 .cov{width:17cqw;height:17cqw;flex:none;font-size:3.4cqw}
 /* covers */
 .cv{position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:8%;font-weight:800;line-height:.9;letter-spacing:-.03em;border-radius:var(--r)}
-.cv span{line-height:.95;overflow-wrap:anywhere}
-.cv em{font:500 .42em/1.1 var(--mono);font-style:normal;letter-spacing:0;opacity:.8}
+.cv span{display:block;white-space:nowrap;line-height:1.15}
+.cv em{display:block;margin-top:.45em;font:500 .42em/1.2 var(--mono);font-style:normal;letter-spacing:0;opacity:.8}
 .wall{position:absolute;inset:-6%;display:grid;grid-template-columns:repeat(7,1fr);gap:2.6cqw;padding:2cqw}
 .wall .cv{aspect-ratio:1;font-size:3.4cqw;opacity:.12;transition:opacity .6s}
 .wall .cv.lit{opacity:1}
@@ -284,8 +284,7 @@ const COVER_LOOKS = [
   ['radial-gradient(circle at 70% 80%,var(--s),var(--sl) 40%,var(--text))', 'var(--ink)'], ['var(--pd)', 'var(--pl)'],
   ['linear-gradient(135deg,var(--p),var(--pl))', 'var(--ink)'], ['radial-gradient(circle at 50% 110%,var(--p),var(--pdd) 70%)', 'var(--text)'],
 ];
-const cover = (c, i, cls = '') => { const [bg, fg] = COVER_LOOKS[i % COVER_LOOKS.length]; return `<div class="cv ${cls}" style="background:${bg};color:${fg}"><span style="font-size:${fitEm(c.title)}em">${txt(c.title).replace(/([-./])/g, '$1<wbr>')}</span><em>${txt(c.sub)}</em></div>`; };
-const fitEm = t => { const L = Math.max(...String(t ?? '').split(/\s+|(?<=[-./])/).map(w => w.length)); return Math.min(1, 6.5 / L).toFixed(2); }; // longest unbreakable run fits the tile
+const cover = (c, i, cls = '') => { const [bg, fg] = COVER_LOOKS[i % COVER_LOOKS.length]; return `<div class="cv ${cls}" style="background:${bg};color:${fg}"><span>${esc(String(c.title ?? '').replace(/\n/g, ' '))}</span><em>${txt(c.sub)}</em></div>`; };
 const odo = (words, id) => `<span class="odo" id="${id}"><span>${words.map(w => `<b>${txt(w)}</b>`).join('')}</span></span>`;
 const roll = (el, id, i) => { el.querySelector(`#${id} > span`).style.transform = `translateY(${-1.4 * i}em)`; };
 function countTo(node, target, ms = 1600, wait = 300) { // eases out over ms, after wait
@@ -381,6 +380,9 @@ async function card() {
 const S = SL.map(s => Object.assign({ duration: ST.duration || 6000, energy: 2 }, s, TYPES[s.type](s)));
 const host = $('#slides'), stage = $('#stage'), segs = $('#segs');
 host.innerHTML = S.map(s => `<section class="slide" style="color:${col(s.color) || 'var(--pl)'}">${fx(s.bg)}${s.html}</section>`).join('');
+// cover titles stay on one line and shrink until they fit their tile (ratios hold when the stage resizes, as sizes are in cqw)
+const fitCovers = () => host.querySelectorAll('.cv span').forEach(sp => { sp.style.fontSize = ''; const k = sp.clientWidth / sp.scrollWidth; if (k < 1) sp.style.fontSize = `${Math.floor(k * 100) / 100}em`; });
+fitCovers(); document.fonts?.ready.then(fitCovers);
 const cards = [...host.children];
 const segmented = ST.progress === 'segments';
 if (segmented) { segs.hidden = false; $('#progLine').style.visibility = 'hidden'; segs.innerHTML = S.map(() => '<i><b></b></i>').join(''); }
