@@ -1,0 +1,54 @@
+{
+  "type": "covers",
+  "title": "Your top repositories",
+  "cardTitle": "Top repositories of 2026",
+  "share": true,
+  "color": "primaryLight",
+  "bg": "top",
+  "duration": 9000,
+  "cue": "hit",
+  "energy": 3,
+  "items": [
+    {
+      "name": "graphql-js",
+      "detail": "543 PRs · 29 contributors",
+      "cover": {
+        "title": "543",
+        "sub": "PRs"
+      }
+    },
+    {
+      "name": "graphiql",
+      "detail": "496 PRs · 28 contributors",
+      "cover": {
+        "title": "496",
+        "sub": "PRs"
+      }
+    },
+    {
+      "name": "graphql.github.io",
+      "detail": "276 PRs · 54 contributors",
+      "cover": {
+        "title": "276",
+        "sub": "PRs"
+      }
+    },
+    {
+      "name": "graphql-wg",
+      "detail": "202 PRs · 24 contributors",
+      "cover": {
+        "title": "202",
+        "sub": "PRs"
+      }
+    },
+    {
+      "name": "ai-wg",
+      "detail": "119 PRs · 21 contributors",
+      "cover": {
+        "title": "119",
+        "sub": "PRs"
+      }
+    }
+  ],
+  "source": "https://graphql.org/blog/2026-12-15-graphql-2026-wrapped/ (source: github.com/graphql/graphql.github.io src/pages/blog/2026-12-15-graphql-2026-wrapped.mdx), table \"Top 10 most active repositories\", rows 1–5, columns \"Pull requests merged\" and \"Contributors\""
+}

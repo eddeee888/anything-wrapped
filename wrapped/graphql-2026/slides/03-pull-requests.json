@@ -1,0 +1,11 @@
+{
+  "type": "number",
+  "pre": "Nice.",
+  "value": 2142,
+  "post": "pull requests merged",
+  "color": "accent",
+  "bg": "streakBottom",
+  "cue": "hit",
+  "energy": 3,
+  "source": "https://graphql.org/blog/2026-12-15-graphql-2026-wrapped/ (source: github.com/graphql/graphql.github.io src/pages/blog/2026-12-15-graphql-2026-wrapped.mdx) (\"GraphQL 2026 Wrapped: 2,142 pull requests merged\") (hero image alt text); \"Nice.\" is editorial"
+}

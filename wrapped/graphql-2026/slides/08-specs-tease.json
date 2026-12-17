@@ -1,0 +1,10 @@
+{
+  "type": "statement",
+  "title": "The specs had\na big year.",
+  "sub": "Let's count them.",
+  "color": "accent",
+  "bg": "streakBottom",
+  "cue": "riser",
+  "duration": 4000,
+  "source": "editorial"
+}
