@@ -1,9 +1,0 @@
-{
-  "type": "statement",
-  "title": "\"200 Not OK\" is\nfinally a thing\nof the past.",
-  "sub": "Sorry, HTTP 500.",
-  "color": "primaryLighter",
-  "bg": "streakBottom",
-  "size": 9,
-  "source": "https://graphql.org/blog/2026-12-15-graphql-2026-wrapped/ (source: github.com/graphql/graphql.github.io src/pages/blog/2026-12-15-graphql-2026-wrapped.mdx) (\"so \"200 Not OK\" is finally a thing of the past (sorry, HTTP 500)\")"
-}

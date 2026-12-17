@@ -1,8 +1,0 @@
-{
-  "type": "statement",
-  "title": "GraphiQL 6\nwent stable.",
-  "sub": "A new Schema Explorer, a Transport API, history diffs, settings and a new design token palette.",
-  "color": "primaryLight",
-  "bg": "streakTop",
-  "source": "https://graphql.org/blog/2026-12-15-graphql-2026-wrapped/ (source: github.com/graphql/graphql.github.io src/pages/blog/2026-12-15-graphql-2026-wrapped.mdx) (\"GraphiQL 6 went stable\"); https://graphql.org/blog/2026-12-15-graphql-2026-wrapped/ (source: github.com/graphql/graphql.github.io src/pages/blog/2026-12-15-graphql-2026-wrapped.mdx) (\"A new Schema Explorer, a Transport API, history diffs, settings (theme, density, font size), a new design token palette\")"
-}
