@@ -1,0 +1,71 @@
+{
+  "type": "pack",
+  "title": "4 New\nGraphQL\nLocals",
+  "label": "Trading card pack",
+  "sub": "Ripping it open…",
+  "outro": "Welcome to the family!",
+  "color": "primaryLight",
+  "bg": "glow",
+  "duration": 14000,
+  "cue": "riser",
+  "energy": 3,
+  "cards": [
+    {
+      "name": "Kerala",
+      "detail": "GraphQL Local",
+      "stats": [
+        {
+          "label": "Country",
+          "value": "India"
+        },
+        {
+          "label": "Joined",
+          "value": "2026"
+        }
+      ]
+    },
+    {
+      "name": "Montreal",
+      "detail": "GraphQL Local",
+      "stats": [
+        {
+          "label": "Country",
+          "value": "Canada"
+        },
+        {
+          "label": "Joined",
+          "value": "2026"
+        }
+      ]
+    },
+    {
+      "name": "Philadelphia",
+      "detail": "GraphQL Local",
+      "stats": [
+        {
+          "label": "Country",
+          "value": "USA"
+        },
+        {
+          "label": "Joined",
+          "value": "2026"
+        }
+      ]
+    },
+    {
+      "name": "Toronto",
+      "detail": "GraphQL Local",
+      "stats": [
+        {
+          "label": "Country",
+          "value": "Canada"
+        },
+        {
+          "label": "Joined",
+          "value": "2026"
+        }
+      ]
+    }
+  ],
+  "source": "https://graphql.org/blog/2026-12-15-graphql-2026-wrapped/ (source: github.com/graphql/graphql.github.io src/pages/blog/2026-12-15-graphql-2026-wrapped.mdx) (\"4 new GraphQL Locals. Welcome to the GraphQL meetups in Kerala, Montreal, Philadelphia and Toronto!\"). Countries are general knowledge, not from the post. \"Joined 2026\": the post lists them as new this year. \"Welcome to the family!\" is editorial"
+}

@@ -120,4 +120,5 @@ Every slide takes `type`, plus optional `color` (a colour key or hex), `bg` (one
 | `persona` | **name**, label, tagline, symbol, code `[{ letter, word }]` |
 | `countdown` | **covers** `[{ title, sub }]`: a wall of tiles, then a spotlight on the first 5, last first |
 | `covers` | **title**, **items** `[{ name, detail, cover: { title, sub } }]`, share (`true` puts these on the share card), cardTitle |
+| `pack` | **title** (on the pack), **cards** `[{ name, detail, image, stats: [{ label, value }] }]`, label (pack footer, default "Trading card pack"), sub (shown while it shakes), tag (side text, default the brand label), outro (heading once the cards settle). The pack tears open and deals each card, then they settle into a grid; give it about `duration: 2500 + cards × 2200 + 3000`. `image` is a file in the project (embedded) or a URL; without one the card shows the name's first letter |
 | `end` | **title**, pre, sub. Shows Share (when a slide has `share`) and Replay |

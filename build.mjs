@@ -38,13 +38,30 @@ if (!files.length) fail(`no slide files in ${slidesDir}`);
 // Required fields per slide type. Keep in step with TYPES in template.html.
 const REQUIRED = {
   cover: ['title'], statement: ['title'], number: ['value'], roll: ['words'], list: ['title', 'items'], stack: ['items'],
-  chemistry: ['title'], persona: ['name'], countdown: ['covers'], covers: ['title', 'items'], end: ['title'],
+  chemistry: ['title'], persona: ['name'], countdown: ['covers'], covers: ['title', 'items'], pack: ['title', 'cards'], end: ['title'],
 };
+// Any "image" that is a file path is embedded as a data URL, so the page stays one file.
+const MIME = { '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.png': 'image/png', '.webp': 'image/webp', '.gif': 'image/gif', '.avif': 'image/avif', '.svg': 'image/svg+xml' };
+function embedImages(o, f) {
+  for (const [k, v] of Object.entries(o)) {
+    if (k === 'image' && typeof v === 'string' && v && !/^(https?:|data:)/.test(v)) {
+      const p = resolve(dir, v);
+      if (!existsSync(p)) fail(`slides/${f}: image not found: ${p}`);
+      const mime = MIME[extname(p).toLowerCase()];
+      if (!mime) fail(`slides/${f}: image ${v} must be one of ${Object.keys(MIME).join(', ')}`);
+      const bytes = readFileSync(p);
+      if (bytes.length > 600_000) console.warn(`wrapped: slides/${f}: ${v} is ${Math.round(bytes.length / 1024)} KB; about 800 px wide is plenty`);
+      o[k] = `data:${mime};base64,${bytes.toString('base64')}`;
+    } else if (v && typeof v === 'object') embedImages(v, f);
+  }
+}
 const slides = files.map(f => {
   const s = readJson(join(slidesDir, f));
   if (!REQUIRED[s.type]) fail(`slides/${f}: unknown type "${s.type}". Use one of: ${Object.keys(REQUIRED).join(', ')}`);
   for (const k of REQUIRED[s.type]) if (s[k] === undefined || s[k] === '') fail(`slides/${f}: type "${s.type}" needs "${k}"`);
   if (s.type === 'number' && typeof s.value !== 'number') fail(`slides/${f}: "value" must be a number`);
+  if (s.type === 'pack' && (!Array.isArray(s.cards) || !s.cards.length || s.cards.some(c => !c?.name))) fail(`slides/${f}: "cards" must be a list of { name, ... }`);
+  embedImages(s, f);
   return { id: f.replace(/\.json$/, ''), ...s };
 });
 if (slides[0].type !== 'cover') fail(`slides/${files[0]}: the first slide must be type "cover" (it holds the start button)`);
