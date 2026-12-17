@@ -1,0 +1,13 @@
+{
+  "type": "number",
+  "pre": "3 community grants,\ntotalling",
+  "prefix": "$",
+  "value": 18000,
+  "post": "awarded in H1",
+  "sub": "For GraphiQL 6, GraphQL.js maintenance and an interactive GraphQL tutorial.",
+  "color": "primaryLight",
+  "bg": "streakBottom",
+  "cue": "hit",
+  "source": "https://graphql.org/blog/2026-12-15-graphql-2026-wrapped/ (source: github.com/graphql/graphql.github.io src/pages/blog/2026-12-15-graphql-2026-wrapped.mdx) (\"3 community grants, totalling $18,000, were awarded in H1\")",
+  "size": 21
+}

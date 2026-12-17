@@ -1,0 +1,35 @@
+{
+  "label": "GraphQL 2026 Wrapped",
+  "cardFooter": "graphql.org · 2026 Wrapped",
+  "colors": {
+    "bg": "#1B1C17",
+    "ink": "#0E0F0B",
+    "text": "#FAFCF3",
+    "primary": "#E10098",
+    "primaryLight": "#FF99E0",
+    "primaryLighter": "#FFCCEF",
+    "primaryDark": "#990069",
+    "primaryDarker": "#660046",
+    "accent": "#C3F655",
+    "accentLight": "#DBF6A2",
+    "accentDark": "#80BB02"
+  },
+  "fonts": {
+    "display": {
+      "family": "Host Grotesk",
+      "file": "fonts/HostGrotesk-VariableFont_wght.woff2",
+      "weight": "300 800"
+    },
+    "mono": {
+      "family": "Commit Mono",
+      "file": "fonts/CommitMono-VariableFont.woff2",
+      "weight": "200 700"
+    }
+  },
+  "radius": 0,
+  "sources": {
+    "colors": "github.com/graphql/graphql.github.io src/app/colors.css (HSL tokens converted to hex): primary* = --color-pri-{base,light,lighter,dark,darker}; accent* = --color-sec-{base,light,dark}; ink = --color-neu-900 (75 15% 5%); text = --color-neu-50 (75 57% 97%); bg = --color-neu-800 (77 14% 20%), the darkest neutral above ink, used because the story style needs a dark background. #E10098 is GraphQL Rhodamine per tailwind.config.ts",
+    "fonts": "src/app/fonts/index.tsx: --font-sans is Host Grotesk, --font-mono is Commit Mono. Both are SIL OFL, so the woff2 files from src/app/fonts/ are embedded",
+    "radius": "src/components: rounded-none is the most common rounding class; the site uses square corners"
+  }
+}

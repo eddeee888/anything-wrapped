@@ -1,0 +1,11 @@
+{
+  "type": "number",
+  "value": 2142,
+  "post": "pull requests merged",
+  "color": "accent",
+  "bg": "streakBottom",
+  "cue": "hit",
+  "energy": 3,
+  "source": "https://graphql.org/blog/2026-12-15-graphql-2026-wrapped/ (source: github.com/graphql/graphql.github.io src/pages/blog/2026-12-15-graphql-2026-wrapped.mdx) (\"GraphQL 2026 Wrapped: 2,142 pull requests merged\") (hero image alt text). Per day: 2,142 / 365 = 5.87, rounded to \"almost 6\"",
+  "sub": "That's almost **6** every single day."
+}

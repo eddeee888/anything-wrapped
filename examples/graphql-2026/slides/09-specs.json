@@ -1,0 +1,26 @@
+{
+  "type": "stack",
+  "title": "Specifications",
+  "color": "primaryLight",
+  "bg": "glow",
+  "duration": 7500,
+  "cue": "hit",
+  "items": [
+    {
+      "value": "1",
+      "label": "new GraphQL spec: September 2026",
+      "color": "accent"
+    },
+    {
+      "value": "1",
+      "label": "first-ever GraphQL over HTTP spec",
+      "color": "primaryLight"
+    },
+    {
+      "value": "8",
+      "label": "GAPs published",
+      "color": "accentLight"
+    }
+  ],
+  "source": "https://graphql.org/blog/2026-12-15-graphql-2026-wrapped/ (source: github.com/graphql/graphql.github.io src/pages/blog/2026-12-15-graphql-2026-wrapped.mdx) (\"1 new GraphQL specification\"); https://graphql.org/blog/2026-12-15-graphql-2026-wrapped/ (source: github.com/graphql/graphql.github.io src/pages/blog/2026-12-15-graphql-2026-wrapped.mdx) (\"1 first-ever GraphQL over HTTP specification\"); https://graphql.org/blog/2026-12-15-graphql-2026-wrapped/ (source: github.com/graphql/graphql.github.io src/pages/blog/2026-12-15-graphql-2026-wrapped.mdx) (\"Eight GAPs are already published on gaps.graphql.org\")"
+}

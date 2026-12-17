@@ -1,0 +1,21 @@
+{
+  "background": "arcs",
+  "reveal": "blur",
+  "progress": "line",
+  "grain": 0.16,
+  "tempo": 116,
+  "duration": 5500,
+  "labels": {
+    "start": "Let's go"
+  },
+  "source": "Screen recording supplied by the user (ScreenRecording_12-17-2026 23-18-55_1.MP4, 2:24, 1320x2868 portrait)",
+  "notes": [
+    "Background: near-black charcoal with soft, blurred neon arcs stacked like ripples at the top and bottom of the cover and closing slides; elsewhere single glowing streaks sweep in from a corner; one hyperspace burst of light streaks before the finale; heavy film grain throughout.",
+    "Text reveal: headlines fade in from a blur and sharpen; numbers count up fast (138 -> 1,724 -> 15,329 -> 34,941) with an escalating one-word cheer above them (Nice / Bravo / Stupendous).",
+    "Pacing: roughly 4-6 s per slide; a teasing statement slide (\"New year, new listening age? Let's find out.\") always precedes the reveal slide.",
+    "Lists: big ranked list with the #1 item larger; a countdown that spotlights #5 to #1 over a wall of dim tiles; a final top-5 list with a Share button.",
+    "Chrome: thin white progress line at the bottom, back button top-left, sound toggle top-right, pill-shaped white Share button.",
+    "Colour use: headline text alternates lavender and lime on dark; two-colour gradients in the light effects.",
+    "Left out: the other product's logo, name, music, artwork, and every personal detail in the recording (names, songs, artists)."
+  ]
+}
