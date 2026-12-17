@@ -2,7 +2,7 @@
   "type": "statement",
   "fill": "accent",
   "color": "ink",
-  "title": "Two peaks:\n**May** and **November**.",
+  "title": "The busiest months:\n**May** and **November**.",
   "sub": "**May:** graphql-js v17 betas and GraphiQL 6 work.\n**November:** the GraphiQL 6 launch and GraphQL Days Paris.\n**August:** everyone was on holiday.",
   "bg": [
     {

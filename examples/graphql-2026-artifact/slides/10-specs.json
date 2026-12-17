@@ -7,18 +7,18 @@
   "title": "Specs, written down and shipped.",
   "items": [
     {
-      "value": "2",
-      "label": "spec releases, including the September 2026 GraphQL spec",
+      "value": "1",
+      "label": "new GraphQL spec: September 2026, the first on a yearly cadence",
       "color": "primary"
+    },
+    {
+      "value": "1",
+      "label": "first-ever GraphQL over HTTP spec",
+      "color": "primaryDark"
     },
     {
       "value": "8",
       "label": "GraphQL Auxiliary Proposals (GAPs) published",
-      "color": "primaryDark"
-    },
-    {
-      "value": "{ }",
-      "label": "empty selection sets, now allowed",
       "color": "ink"
     }
   ],

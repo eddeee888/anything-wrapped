@@ -1,0 +1,45 @@
+{
+  "type": "list",
+  "fill": "accent",
+  "color": "ink",
+  "energy": 3,
+  "duration": 9000,
+  "title": "New and experimental in GraphQL.js",
+  "items": [
+    {
+      "name": "Tracing channels"
+    },
+    {
+      "name": "Directives on\ndirectives",
+      "detail": "On directive definitions"
+    },
+    {
+      "name": "Empty selection sets",
+      "detail": "Now allowed by the spec"
+    },
+    {
+      "name": "Empty types",
+      "detail": "In progress"
+    }
+  ],
+  "bg": [
+    {
+      "shape": "star",
+      "x": 66,
+      "y": 78,
+      "size": 40,
+      "color": "primary",
+      "speed": 20,
+      "turn": 90
+    },
+    {
+      "shape": "dots",
+      "x": -8,
+      "y": 82,
+      "size": 26,
+      "color": "ink",
+      "opacity": 0.35
+    }
+  ],
+  "source": "GraphQL 2026: Wrapped (graphql.org/blog/2026-12-15-graphql-2026-wrapped)"
+}
