@@ -1,0 +1,21 @@
+{
+  "type": "number",
+  "fill": "primaryDarker",
+  "color": "#FFEBF9",
+  "energy": 3,
+  "value": 100,
+  "suffix": "+",
+  "post": "working group meetings,\nwith agendas and notes on GitHub.",
+  "sub": "Composite Schemas was the busiest, meeting almost every week.",
+  "bg": [
+    {
+      "shape": "ring",
+      "x": 62,
+      "y": 6,
+      "size": 40,
+      "color": "accent",
+      "opacity": 0.8
+    }
+  ],
+  "source": "GraphQL 2026: Wrapped (graphql.org/blog/2026-12-15-graphql-2026-wrapped)"
+}

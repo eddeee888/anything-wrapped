@@ -1,0 +1,26 @@
+{
+  "type": "statement",
+  "fill": "ink",
+  "color": "text",
+  "title": "The first-ever\n**GraphQL over HTTP**\nspec shipped.",
+  "sub": "With clear status codes, so \"200 Not OK\" is finally a thing of the past.",
+  "bg": [
+    {
+      "shape": "dots",
+      "x": 64,
+      "y": 6,
+      "size": 32,
+      "color": "accent",
+      "opacity": 0.5
+    },
+    {
+      "shape": "half",
+      "x": -8,
+      "y": 84,
+      "size": 56,
+      "color": "primary",
+      "speed": 15
+    }
+  ],
+  "source": "GraphQL 2026: Wrapped (graphql.org/blog/2026-12-15-graphql-2026-wrapped)"
+}

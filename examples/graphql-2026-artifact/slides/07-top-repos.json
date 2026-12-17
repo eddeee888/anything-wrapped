@@ -1,0 +1,48 @@
+{
+  "type": "list",
+  "fill": "#EDFAD1",
+  "color": "ink",
+  "cue": "hit",
+  "energy": 4,
+  "duration": 10000,
+  "title": "Most active repos",
+  "items": [
+    {
+      "name": "graphql-js",
+      "detail": "29 contributors, on the way to v17",
+      "value": "543 PRs"
+    },
+    {
+      "name": "graphiql",
+      "detail": "28 contributors",
+      "value": "496 PRs"
+    },
+    {
+      "name": "graphql.github.io",
+      "detail": "54 contributors",
+      "value": "276 PRs"
+    },
+    {
+      "name": "graphql-wg",
+      "detail": "24 contributors",
+      "value": "202 PRs"
+    },
+    {
+      "name": "ai-wg",
+      "detail": "21 contributors",
+      "value": "119 PRs"
+    }
+  ],
+  "bg": [
+    {
+      "shape": "star",
+      "x": 66,
+      "y": 78,
+      "size": 44,
+      "color": "primaryLighter",
+      "speed": 26,
+      "turn": 120
+    }
+  ],
+  "source": "GraphQL 2026: Wrapped (graphql.org/blog/2026-12-15-graphql-2026-wrapped)"
+}

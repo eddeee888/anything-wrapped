@@ -1,0 +1,26 @@
+{
+  "type": "statement",
+  "fill": "accent",
+  "color": "ink",
+  "title": "Two peaks:\n**May** and **November**.",
+  "sub": "**May:** graphql-js v17 betas and GraphiQL 6 work.\n**November:** the GraphiQL 6 launch and GraphQL Days Paris.\n**August:** everyone was on holiday.",
+  "bg": [
+    {
+      "shape": "dots",
+      "x": 66,
+      "y": 5,
+      "size": 28,
+      "color": "primaryDark",
+      "opacity": 0.5
+    },
+    {
+      "shape": "half",
+      "x": -10,
+      "y": 86,
+      "size": 44,
+      "color": "primaryDark",
+      "speed": 15
+    }
+  ],
+  "source": "GraphQL 2026: Wrapped (graphql.org/blog/2026-12-15-graphql-2026-wrapped)"
+}

@@ -1,0 +1,27 @@
+{
+  "type": "statement",
+  "fill": "primaryDarker",
+  "color": "#FFEBF9",
+  "cue": "riser",
+  "duration": 4200,
+  "title": "How many pull requests were merged across the GraphQL repos this year?",
+  "bg": [
+    {
+      "shape": "star",
+      "x": 66,
+      "y": 70,
+      "size": 30,
+      "color": "accent",
+      "speed": 22,
+      "turn": 90
+    },
+    {
+      "shape": "ring",
+      "x": -22,
+      "y": 8,
+      "size": 36,
+      "color": "primaryLight"
+    }
+  ],
+  "source": "GraphQL 2026: Wrapped (graphql.org/blog/2026-12-15-graphql-2026-wrapped)"
+}

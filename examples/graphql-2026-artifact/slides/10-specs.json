@@ -1,0 +1,36 @@
+{
+  "type": "stack",
+  "fill": "text",
+  "color": "ink",
+  "energy": 3,
+  "duration": 9000,
+  "title": "Specs, written down and shipped.",
+  "items": [
+    {
+      "value": "2",
+      "label": "spec releases, including the September 2026 GraphQL spec",
+      "color": "primary"
+    },
+    {
+      "value": "8",
+      "label": "GraphQL Auxiliary Proposals (GAPs) published",
+      "color": "primaryDark"
+    },
+    {
+      "value": "{ }",
+      "label": "empty selection sets, now allowed",
+      "color": "ink"
+    }
+  ],
+  "bg": [
+    {
+      "shape": "flower",
+      "x": 68,
+      "y": -6,
+      "size": 44,
+      "color": "primary",
+      "speed": 20
+    }
+  ],
+  "source": "GraphQL 2026: Wrapped (graphql.org/blog/2026-12-15-graphql-2026-wrapped)"
+}

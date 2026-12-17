@@ -40,6 +40,8 @@ const REQUIRED = {
   cover: ['title'], statement: ['title'], number: ['value'], roll: ['words'], list: ['title', 'items'], stack: ['items'],
   chemistry: ['title'], persona: ['name'], countdown: ['covers'], covers: ['title', 'items'], pack: ['title', 'cards'], end: ['title'],
 };
+// Paper shapes a slide's "bg" can hold. Keep in step with SHAPES in template.html.
+const SHAPES = ['circle', 'ring', 'half', 'star', 'flower', 'dots', 'stripes', 'squiggle'];
 // Any "image" that is a file path is embedded as a data URL, so the page stays one file.
 const MIME = { '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.png': 'image/png', '.webp': 'image/webp', '.gif': 'image/gif', '.avif': 'image/avif', '.svg': 'image/svg+xml' };
 function embedImages(o, f) {
@@ -60,6 +62,7 @@ const slides = files.map(f => {
   if (!REQUIRED[s.type]) fail(`slides/${f}: unknown type "${s.type}". Use one of: ${Object.keys(REQUIRED).join(', ')}`);
   for (const k of REQUIRED[s.type]) if (s[k] === undefined || s[k] === '') fail(`slides/${f}: type "${s.type}" needs "${k}"`);
   if (s.type === 'number' && typeof s.value !== 'number') fail(`slides/${f}: "value" must be a number`);
+  for (const o of [].concat(s.bg ?? [])) if (typeof o === 'object' && !SHAPES.includes(o?.shape)) fail(`slides/${f}: a "bg" shape needs "shape": one of ${SHAPES.join(', ')}`);
   if (s.type === 'pack' && (!Array.isArray(s.cards) || !s.cards.length || s.cards.some(c => !c?.name))) fail(`slides/${f}: "cards" must be a list of { name, ... }`);
   embedImages(s, f);
   return { id: f.replace(/\.json$/, ''), ...s };

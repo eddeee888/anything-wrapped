@@ -1,0 +1,30 @@
+{
+  "type": "statement",
+  "fill": "#363A2C",
+  "color": "primaryLight",
+  "cue": "riser",
+  "duration": 3800,
+  "title": "Out of every GraphQL repo,\none merged more than any other.",
+  "size": 8.4,
+  "bg": [
+    {
+      "shape": "ring",
+      "x": -20,
+      "y": 4,
+      "size": 60,
+      "color": "primary",
+      "speed": 8,
+      "opacity": 0.6
+    },
+    {
+      "shape": "ring",
+      "x": 56,
+      "y": 70,
+      "size": 52,
+      "color": "primaryDark",
+      "speed": 10,
+      "opacity": 0.8
+    }
+  ],
+  "source": "GraphQL 2026: Wrapped (graphql.org/blog/2026-12-15-graphql-2026-wrapped)"
+}

@@ -106,7 +106,7 @@ node "<this skill folder>/build.mjs" <project>
 
 ## Slide types
 
-Every slide takes `type`, plus optional `color` (a colour key or hex), `bg` (one effect or a list), `duration` (ms; `0` waits for a tap), `energy` (music, 0–4), `cue` (`riser` before a reveal, `hit` on it) and `source`. `\n` in text breaks the line, and `**text**` makes it bold.
+Every slide takes `type`, plus optional `color` (a colour key or hex), `fill` (a solid slide background, a colour key or hex; `color` then also colours the subline, button and progress bar), `bg` (one effect or a list; a list can also hold paper shapes, see below), `duration` (ms; `0` waits for a tap), `energy` (music, 0–4), `cue` (`riser` before a reveal, `hit` on it) and `source`. `\n` in text breaks the line, and `**text**` makes it bold.
 
 | `type` | Fields (required in bold) |
 | --- | --- |
@@ -122,3 +122,5 @@ Every slide takes `type`, plus optional `color` (a colour key or hex), `bg` (one
 | `covers` | **title**, **items** `[{ name, detail, cover: { title, sub } }]`, share (`true` puts these on the share card), cardTitle |
 | `pack` | **title** (on the pack), **cards** `[{ name, detail, image, stats: [{ label, value }] }]`, label (pack footer, default "Trading card pack"), sub (shown while it shakes), tag (side text, default the brand label), outro (heading once the cards settle). The pack tears open and deals each card, then they settle into a grid; give it about `duration: 2500 + cards × 2200 + 3000`. `image` is a file in the project (embedded) or a URL; without one the card shows the name's first letter |
 | `end` | **title**, pre, sub. Shows Share (when a slide has `share`) and Replay |
+
+A paper shape in `bg` is `{ "shape", x, y, size, color, opacity, speed, turn }`: `shape` is `circle`, `ring`, `half`, `star`, `flower`, `dots`, `stripes` or `squiggle`; `x` and `size` are in % of the width, `y` in % of the height; it drifts slowly (`speed` seconds a loop, `turn` degrees). Use them with `fill` for a flat, cut-paper look, and keep them to the edges so they don't sit behind text.

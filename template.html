@@ -21,11 +21,12 @@ body{display:grid;place-items:center}
 .top button,.next{all:unset;cursor:pointer;width:10cqw;height:10cqw;border-radius:50%;display:grid;place-items:center;background:rgba(0,0,0,.35);backdrop-filter:blur(8px)}
 .top svg,.next svg{width:5cqw;height:5cqw;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 .top .tt{font:600 3.2cqw/1 var(--mono);letter-spacing:.04em;padding:2.2cqw 3.4cqw;border-radius:99px;background:rgba(0,0,0,.35);backdrop-filter:blur(8px)}
-.segs{position:absolute;top:1.6cqw;left:4cqw;right:4cqw;display:flex;gap:1cqw;z-index:50}.segs i{flex:1;height:.7cqw;min-height:2px;border-radius:9px;background:rgba(255,255,255,.25);overflow:hidden}
+.segs{position:absolute;top:1.6cqw;left:4cqw;right:4cqw;display:flex;gap:1cqw;z-index:50}.segs i{flex:1;height:.7cqw;min-height:2px;border-radius:9px;background:color-mix(in srgb,var(--ui,var(--text)) 25%,transparent);overflow:hidden}
 .bottom{position:absolute;left:5cqw;right:5cqw;bottom:4.4cqw;z-index:50;display:flex;align-items:flex-end;gap:4cqw}
-.nx{display:flex;flex-direction:column;align-items:center;gap:1.4cqw;font:500 2.6cqw/1 var(--sans);opacity:.85}
-.prog{flex:1;height:.7cqw;min-height:2px;background:rgba(255,255,255,.22);border-radius:9px;overflow:hidden;margin-bottom:4.6cqw}
-.prog i,.segs b{display:block;height:100%;background:var(--text);transform:scaleX(0);transform-origin:left}
+.nx{display:flex;flex-direction:column;align-items:center;gap:1.4cqw;font:500 2.6cqw/1 var(--sans);opacity:.85;color:var(--ui,var(--text))}
+.nx button{color:var(--text)}
+.prog{flex:1;height:.7cqw;min-height:2px;background:color-mix(in srgb,var(--ui,var(--text)) 22%,transparent);border-radius:9px;overflow:hidden;margin-bottom:4.6cqw}
+.prog i,.segs b{display:block;height:100%;background:var(--ui,var(--text));transform:scaleX(0);transform-origin:left}
 .run{animation:fill var(--len) linear forwards}.held .run{animation-play-state:paused}@keyframes fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 /* slides */
 .slide{position:absolute;inset:0;opacity:0;pointer-events:none;transition:opacity .6s ease}
@@ -59,6 +60,9 @@ strong{font-weight:800}
 .globe{width:52cqw;height:52cqw;border-radius:50%;position:relative;overflow:hidden;margin-bottom:6cqw;background:radial-gradient(circle at 35% 30%,var(--pd),var(--pdd) 45%,#000 80%);box-shadow:0 0 12cqw var(--pd),inset -4cqw -4cqw 8cqw #000}
 .globe::before{content:"";position:absolute;inset:0;background-image:radial-gradient(var(--s) 22%,transparent 26%);background-size:3.4cqw 3.4cqw;opacity:.55;-webkit-mask:radial-gradient(circle at 40% 40%,#000 30%,transparent 72%);mask:radial-gradient(circle at 40% 40%,#000 30%,transparent 72%);animation:spinx 14s linear infinite}
 @keyframes spinx{to{background-position:68cqw 0}}
+/* paper shapes: flat cut-outs that drift */
+.shp{position:absolute;animation:drift var(--t,14s) ease-in-out infinite}.shp svg{display:block;width:100%;height:100%;overflow:visible}
+@keyframes drift{50%{transform:translate(3cqw,-4cqw) rotate(var(--rot,18deg))}}
 /* odometer */
 .odo{display:inline-block;height:1.4em;overflow:hidden;vertical-align:bottom}
 .odo span{display:block;transition:transform 1.4s cubic-bezier(.6,0,.2,1)}
@@ -90,7 +94,7 @@ strong{font-weight:800}
 .on .hero{animation:zoom 1.6s cubic-bezier(.2,1.2,.3,1) both,float 6s 1.6s ease-in-out infinite}
 @keyframes zoom{from{opacity:0;transform:scale(.08) rotate(-40deg)}to{opacity:1;transform:none}}
 .code{display:flex;gap:2cqw;margin-top:5cqw;flex-wrap:wrap;justify-content:center}.code div{border:.3cqw solid currentColor;border-radius:var(--r);padding:2.4cqw 3cqw;min-width:15cqw}.code b{display:block;font-size:8cqw;font-weight:800}.code small{font:500 2.3cqw/1 var(--mono);text-transform:uppercase}
-.btn{all:unset;pointer-events:auto;cursor:pointer;background:var(--text);color:var(--ink);font-weight:700;font-size:4cqw;padding:3.4cqw 7cqw;border-radius:99px;position:relative;z-index:35;display:inline-block}
+.btn{all:unset;pointer-events:auto;cursor:pointer;background:var(--text);color:var(--btnfg,var(--ink));font-weight:700;font-size:4cqw;padding:3.4cqw 7cqw;border-radius:99px;position:relative;z-index:35;display:inline-block}
 .btn.gh{background:transparent;color:var(--text);border:.3cqw solid color-mix(in srgb,var(--text) 60%,transparent)}
 /* pack: a foil trading-card pack shakes, tears open and deals its cards, which then settle into a grid */
 .pkw{position:absolute;inset:0;display:grid;place-items:center;overflow:hidden}.pkw>*{grid-area:1/1}
@@ -136,7 +140,7 @@ strong{font-weight:800}
 .sheet.open{display:flex}.sheet img{max-height:72%;max-width:100%;box-shadow:0 4cqw 12cqw #000}
 .sheet p{font:500 3cqw/1.4 var(--mono);opacity:.8;text-align:center}
 .held .prog i,.held .segs b{opacity:.4}
-@media (prefers-reduced-motion:reduce){.arc,.streak,.glow,.obj,.ball,.globe::before,.pkw *,.pkw *::after{animation:none!important}}
+@media (prefers-reduced-motion:reduce){.shp,.arc,.streak,.glow,.obj,.ball,.globe::before,.pkw *,.pkw *::after{animation:none!important}}
 </style>
 </head>
 <body>
@@ -277,7 +281,16 @@ const FX = { arcs: '<div class="arc t"></div><div class="arc btm"></div>', top: 
   streaks: '<div class="streak" style="top:-12%;--rt:-18deg"></div><div class="streak" style="bottom:-10%;--rt:-28deg;animation-delay:-4s"></div>',
   streakTop: '<div class="streak" style="top:-12%;--rt:-18deg"></div>', streakBottom: '<div class="streak" style="bottom:-10%;--rt:-28deg;animation-delay:-4s"></div>',
   streakMid: '<div class="streak" style="top:30%;--rt:-35deg"></div>', glow: '<div class="glow"></div>', none: '' };
-const fx = bg => `<div class="fx">${[].concat(bg ?? ST.background ?? 'arcs').map(k => FX[k] ?? '').join('')}</div>`;
+const star = (n, r1, r2) => 'M' + Array.from({ length: n * 2 }, (_, i) => { const r = i % 2 ? r2 : r1, a = i * Math.PI / n; return `${(50 + r * Math.cos(a)).toFixed(1)} ${(50 + r * Math.sin(a)).toFixed(1)}`; }).join('L') + 'z';
+const flower = 'M' + Array.from({ length: 72 }, (_, i) => { const a = i / 72 * Math.PI * 2, r = 40 + 10 * Math.sin(a * 6); return `${(50 + r * Math.cos(a)).toFixed(1)} ${(50 + r * Math.sin(a)).toFixed(1)}`; }).join('L') + 'z';
+const SHAPES = { // each fills a 100x100 box with currentColor
+  circle: '<circle cx="50" cy="50" r="50"/>', ring: '<circle cx="50" cy="50" r="42" fill="none" stroke="currentColor" stroke-width="12"/>',
+  half: '<path d="M0 50a50 50 0 0 1 100 0z"/>', star: `<path d="${star(8, 50, 22)}"/>`, flower: `<path d="${flower}"/>`,
+  dots: Array.from({ length: 25 }, (_, i) => `<circle cx="${10 + i % 5 * 20}" cy="${10 + Math.floor(i / 5) * 20}" r="4"/>`).join(''),
+  stripes: [0, 1, 2, 3, 4].map(i => `<rect y="${i * 20}" width="100" height="10" rx="5"/>`).join(''),
+  squiggle: '<path d="M5 50q11-25 22 0t22 0 22 0 22 0" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/>' };
+const shape = o => `<div class="shp" style="left:${o.x ?? 0}cqw;top:${o.y ?? 0}cqh;width:${o.size ?? 30}cqw;height:${o.size ?? 30}cqw;color:${col(o.color) || 'var(--p)'};opacity:${o.opacity ?? 1};--t:${o.speed ?? 14}s;--rot:${o.turn ?? 18}deg"><svg viewBox="0 0 100 100" fill="currentColor">${SHAPES[o.shape] ?? ''}</svg></div>`;
+const fx = bg => `<div class="fx">${[].concat(bg ?? ST.background ?? 'arcs').map(k => typeof k === 'object' ? shape(k) : FX[k] ?? '').join('')}</div>`;
 const COVER_LOOKS = [
   ['linear-gradient(160deg,var(--s),var(--sd))', 'var(--ink)'], ['radial-gradient(circle at 30% 20%,var(--pl),var(--p) 60%,var(--pdd))', 'var(--text)'],
   ['linear-gradient(200deg,var(--text),var(--plr))', 'var(--ink)'], ['repeating-linear-gradient(135deg,var(--ink) 0 6%,var(--bg) 6% 12%)', 'var(--s)'],
@@ -379,7 +392,13 @@ async function card() {
    Holding anywhere pauses that animation and the sound; a short tap moves back (left 30%) or on. */
 const S = SL.map(s => Object.assign({ duration: ST.duration || 6000, energy: 2 }, s, TYPES[s.type](s)));
 const host = $('#slides'), stage = $('#stage'), segs = $('#segs');
-host.innerHTML = S.map(s => `<section class="slide" style="color:${col(s.color) || 'var(--pl)'}">${fx(s.bg)}${s.html}</section>`).join('');
+const fg = s => col(s.color) || 'var(--pl)';
+// a slide with "fill" gets a solid background; its text colour also drives the subline, button and progress bar.
+// Hex values, not var(): the slide overrides --text, so var(--text) on it would point at itself.
+const hex = k => !k ? '' : k.startsWith('#') ? k : B.colors?.[k] || '';
+const ink = s => hex(s.color) || hex('primaryLight');
+const look = s => s.fill ? `background:${hex(s.fill)};--text:${ink(s)};--btnfg:${hex(s.fill)};` : '';
+host.innerHTML = S.map(s => `<section class="slide" style="color:${fg(s)};${look(s)}">${fx(s.bg)}${s.html}</section>`).join('');
 // cover titles stay on one line and shrink until they fit their tile (ratios hold when the stage resizes, as sizes are in cqw)
 const fitCovers = () => host.querySelectorAll('.cv span').forEach(sp => { sp.style.fontSize = ''; const k = sp.clientWidth / sp.scrollWidth; if (k < 1) sp.style.fontSize = `${Math.floor(k * 100) / 100}em`; });
 fitCovers(); document.fonts?.ready.then(fitCovers);
@@ -406,6 +425,7 @@ function go(n) {
   s.enter && s.enter(card);
   if (deck.begun) { Sound.level(s.energy); if (s.cue === 'riser') Sound.swell(Math.max(1, s.duration / 1000 - .3)); if (s.cue === 'hit') Sound.drop(); }
   $('.top').style.visibility = deck.at ? 'visible' : 'hidden';
+  stage.style.setProperty('--ui', s.fill ? ink(s) : 'var(--text)');
   meter();
 }
 function start() { if (deck.begun) return; deck.begun = true; Sound.on(); soundIcon(); go(1); }

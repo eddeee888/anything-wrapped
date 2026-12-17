@@ -1,0 +1,28 @@
+{
+  "type": "number",
+  "fill": "#F3F4F0",
+  "color": "ink",
+  "energy": 3,
+  "value": 54,
+  "pre": "But the repo with the most people in it was **graphql.github.io**:",
+  "post": "contributors to the website and docs.",
+  "sub": "Nearly as many as graphql-js (29) and GraphiQL (28) combined.",
+  "bg": [
+    {
+      "shape": "circle",
+      "x": -14,
+      "y": 70,
+      "size": 30,
+      "color": "primaryLighter"
+    },
+    {
+      "shape": "dots",
+      "x": 66,
+      "y": 6,
+      "size": 28,
+      "color": "ink",
+      "opacity": 0.35
+    }
+  ],
+  "source": "GraphQL 2026: Wrapped (graphql.org/blog/2026-12-15-graphql-2026-wrapped)"
+}

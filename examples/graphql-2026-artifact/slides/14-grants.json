@@ -1,0 +1,21 @@
+{
+  "type": "number",
+  "fill": "#EDFAD1",
+  "color": "ink",
+  "energy": 3,
+  "value": 18000,
+  "prefix": "$",
+  "size": 22,
+  "post": "in community grants,\nacross 3 projects.",
+  "sub": "GraphiQL 6, GraphQL.js maintenance and an interactive GraphQL tutorial.",
+  "bg": [
+    {
+      "shape": "circle",
+      "x": -16,
+      "y": 76,
+      "size": 34,
+      "color": "primaryDark"
+    }
+  ],
+  "source": "GraphQL 2026: Wrapped (graphql.org/blog/2026-12-15-graphql-2026-wrapped)"
+}

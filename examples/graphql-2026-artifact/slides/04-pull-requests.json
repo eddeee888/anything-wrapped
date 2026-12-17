@@ -1,0 +1,30 @@
+{
+  "type": "number",
+  "fill": "primaryLighter",
+  "color": "ink",
+  "cue": "hit",
+  "energy": 3,
+  "value": 2142,
+  "pre": "The community merged",
+  "post": "pull requests.",
+  "sub": "From **139** people who got at least one PR merged. Bots not counted.",
+  "bg": [
+    {
+      "shape": "circle",
+      "x": 40,
+      "y": 72,
+      "size": 100,
+      "color": "primaryLight",
+      "speed": 16
+    },
+    {
+      "shape": "star",
+      "x": 74,
+      "y": 13,
+      "size": 20,
+      "color": "ink",
+      "turn": 90
+    }
+  ],
+  "source": "GraphQL 2026: Wrapped (graphql.org/blog/2026-12-15-graphql-2026-wrapped)"
+}

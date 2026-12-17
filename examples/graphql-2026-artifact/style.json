@@ -1,0 +1,20 @@
+{
+  "background": "none",
+  "reveal": "rise",
+  "progress": "segments",
+  "grain": 0.05,
+  "tempo": 112,
+  "duration": 8000,
+  "labels": {
+    "start": "Let's go"
+  },
+  "source": "GraphQL 2026 Wrapped artifact supplied by the user (https://claude.ai/artifact/7os13oFYNpmK4HouA6dBJK)",
+  "notes": [
+    "Background: every slide is one flat, solid colour from the brand (cream, magenta, violet, pink, lime, near-black, pale green); no light effects. Flat paper-cut shapes (flowers, stars, rings, circles, dots, stripes, a squiggle) sit at the edges and drift slowly.",
+    "Text reveal: lines rise in from below, one after another; big numbers count up; tiles and chips pop in.",
+    "Pacing: about 7.5-10 s per slide, shorter (about 4 s) for the tease before a reveal; music energy rises through the story with a riser before reveals and a hit on them.",
+    "Layout: a small uppercase mono kicker over a large tight headline; ranked lists with bars; 2x2 stat tiles; a typed terminal line; a personality slide with a four-letter code; a share card at the end.",
+    "Chrome: a segment per slide at the top in the slide's text colour, pause and sound buttons, light grain (about 5%), square corners.",
+    "Not carried over: the quiz, the months grid, the terminal and the tile grid have no slide type here, so they became statements, stacks and lists."
+  ]
+}

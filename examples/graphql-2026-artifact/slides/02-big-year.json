@@ -1,0 +1,37 @@
+{
+  "type": "statement",
+  "fill": "primary",
+  "color": "text",
+  "energy": 1,
+  "duration": 6000,
+  "title": "2026 was a big year for GraphQL.",
+  "sub": "The community shipped, organised and celebrated. Let's look back at all of it.",
+  "bg": [
+    {
+      "shape": "circle",
+      "x": 58,
+      "y": -6,
+      "size": 70,
+      "color": "primaryLight",
+      "speed": 16
+    },
+    {
+      "shape": "star",
+      "x": -10,
+      "y": 74,
+      "size": 46,
+      "color": "ink",
+      "speed": 20,
+      "turn": 60
+    },
+    {
+      "shape": "stripes",
+      "x": 68,
+      "y": 80,
+      "size": 34,
+      "color": "text",
+      "opacity": 0.5
+    }
+  ],
+  "source": "GraphQL 2026: Wrapped (graphql.org/blog/2026-12-15-graphql-2026-wrapped)"
+}

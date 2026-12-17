@@ -1,0 +1,30 @@
+{
+  "type": "end",
+  "fill": "ink",
+  "color": "text",
+  "energy": 3,
+  "pre": "To everyone who sent a PR, filed an issue, joined a call, gave a talk or organised a meetup:",
+  "title": "Thank you!",
+  "sub": "See you in 2027.",
+  "bg": [
+    {
+      "shape": "circle",
+      "x": 50,
+      "y": 70,
+      "size": 80,
+      "color": "primary",
+      "speed": 16
+    },
+    {
+      "shape": "star",
+      "x": -12,
+      "y": 6,
+      "size": 40,
+      "color": "accent",
+      "speed": 20,
+      "turn": 90,
+      "opacity": 0.8
+    }
+  ],
+  "source": "GraphQL 2026: Wrapped (graphql.org/blog/2026-12-15-graphql-2026-wrapped)"
+}

@@ -1,0 +1,27 @@
+{
+  "type": "statement",
+  "fill": "accent",
+  "color": "ink",
+  "title": "4 new GraphQL Locals",
+  "sub": "**Kerala, Montreal, Philadelphia and Toronto.**\nPlus 14 Local events and 2 GraphQL Virtuals.",
+  "bg": [
+    {
+      "shape": "star",
+      "x": 64,
+      "y": 8,
+      "size": 32,
+      "color": "primary",
+      "speed": 18,
+      "turn": 90
+    },
+    {
+      "shape": "ring",
+      "x": -16,
+      "y": 72,
+      "size": 40,
+      "color": "ink",
+      "opacity": 0.8
+    }
+  ],
+  "source": "GraphQL 2026: Wrapped (graphql.org/blog/2026-12-15-graphql-2026-wrapped)"
+}

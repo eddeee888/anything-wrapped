@@ -1,0 +1,42 @@
+{
+  "type": "list",
+  "fill": "primary",
+  "color": "ink",
+  "energy": 4,
+  "duration": 9500,
+  "title": "7 GraphQL Days. 45 sessions.",
+  "items": [
+    {
+      "name": "Singapore"
+    },
+    {
+      "name": "New York City"
+    },
+    {
+      "name": "Amsterdam"
+    },
+    {
+      "name": "Bengaluru"
+    },
+    {
+      "name": "London"
+    },
+    {
+      "name": "Melbourne"
+    },
+    {
+      "name": "Paris"
+    }
+  ],
+  "bg": [
+    {
+      "shape": "squiggle",
+      "x": 44,
+      "y": 82,
+      "size": 60,
+      "color": "ink",
+      "opacity": 0.7
+    }
+  ],
+  "source": "GraphQL 2026: Wrapped (graphql.org/blog/2026-12-15-graphql-2026-wrapped)"
+}

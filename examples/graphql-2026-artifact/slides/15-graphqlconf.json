@@ -1,0 +1,38 @@
+{
+  "type": "stack",
+  "fill": "#363A2C",
+  "color": "text",
+  "cue": "hit",
+  "energy": 4,
+  "duration": 9000,
+  "title": "GraphQLConf went home to the Bay Area.",
+  "items": [
+    {
+      "value": "73",
+      "label": "sessions",
+      "color": "primaryLight"
+    },
+    {
+      "value": "77",
+      "label": "speakers",
+      "color": "accent"
+    },
+    {
+      "value": "71",
+      "label": "recordings, up on GraphQL TV",
+      "color": "text"
+    }
+  ],
+  "bg": [
+    {
+      "shape": "flower",
+      "x": 56,
+      "y": -8,
+      "size": 56,
+      "color": "primary",
+      "speed": 12,
+      "opacity": 0.7
+    }
+  ],
+  "source": "GraphQL 2026: Wrapped (graphql.org/blog/2026-12-15-graphql-2026-wrapped)"
+}

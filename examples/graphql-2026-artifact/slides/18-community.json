@@ -1,0 +1,26 @@
+{
+  "type": "stack",
+  "fill": "primaryLighter",
+  "color": "ink",
+  "energy": 3,
+  "duration": 9500,
+  "title": "None of it happens without the people.",
+  "items": [
+    {
+      "value": "41",
+      "label": "Ambassadors from 15 countries",
+      "color": "primary"
+    },
+    {
+      "value": "52",
+      "label": "GraphQL Stars",
+      "color": "primaryDark"
+    },
+    {
+      "value": "+1",
+      "label": "new Foundation member: welcome, WunderGraph",
+      "color": "ink"
+    }
+  ],
+  "source": "GraphQL 2026: Wrapped (graphql.org/blog/2026-12-15-graphql-2026-wrapped)"
+}

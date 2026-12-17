@@ -1,0 +1,40 @@
+{
+  "type": "list",
+  "fill": "primaryDark",
+  "color": "text",
+  "duration": 9000,
+  "title": "Open to anyone",
+  "items": [
+    {
+      "name": "Composite\nSchemas",
+      "detail": "Meeting almost every week"
+    },
+    {
+      "name": "AI",
+      "detail": "Semantic introspection, @mock, embeddings"
+    },
+    {
+      "name": "Golden Path",
+      "detail": "New, meeting since February"
+    },
+    {
+      "name": "OpenTelemetry",
+      "detail": "Semantic conventions for GraphQL"
+    },
+    {
+      "name": "Community",
+      "detail": "Grants, events, Locals and outreach"
+    }
+  ],
+  "bg": [
+    {
+      "shape": "squiggle",
+      "x": 46,
+      "y": 82,
+      "size": 44,
+      "color": "accent",
+      "opacity": 0.8
+    }
+  ],
+  "source": "GraphQL 2026: Wrapped (graphql.org/blog/2026-12-15-graphql-2026-wrapped)"
+}

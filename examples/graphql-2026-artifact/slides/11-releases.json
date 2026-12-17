@@ -1,0 +1,38 @@
+{
+  "type": "stack",
+  "fill": "#507401",
+  "color": "accentLight",
+  "energy": 3,
+  "duration": 9000,
+  "title": "The big releases",
+  "items": [
+    {
+      "value": "v17",
+      "label": "GraphQL.js, shipped in June"
+    },
+    {
+      "value": "6",
+      "label": "GraphiQL, stable in November"
+    }
+  ],
+  "bg": [
+    {
+      "shape": "star",
+      "x": 70,
+      "y": 4,
+      "size": 34,
+      "color": "accentLight",
+      "speed": 24,
+      "turn": 120
+    },
+    {
+      "shape": "circle",
+      "x": -20,
+      "y": 78,
+      "size": 44,
+      "color": "accentDark",
+      "opacity": 0.7
+    }
+  ],
+  "source": "GraphQL 2026: Wrapped (graphql.org/blog/2026-12-15-graphql-2026-wrapped)"
+}
