@@ -284,7 +284,7 @@ const COVER_LOOKS = [
   ['radial-gradient(circle at 70% 80%,var(--s),var(--sl) 40%,var(--text))', 'var(--ink)'], ['var(--pd)', 'var(--pl)'],
   ['linear-gradient(135deg,var(--p),var(--pl))', 'var(--ink)'], ['radial-gradient(circle at 50% 110%,var(--p),var(--pdd) 70%)', 'var(--text)'],
 ];
-const cover = (c, i, cls = '') => { const [bg, fg] = COVER_LOOKS[i % COVER_LOOKS.length]; return `<div class="cv ${cls}" style="background:${bg};color:${fg}"><span>${esc(String(c.title ?? '').replace(/\n/g, ' '))}</span><em>${txt(c.sub)}</em></div>`; };
+const cover = (c, i, cls = '') => { const [bg, fg] = COVER_LOOKS[i % COVER_LOOKS.length]; return `<div class="cv ${cls}" style="background:${bg};color:${fg}"><span>${txt(c.title)}</span><em>${txt(c.sub)}</em></div>`; };
 const odo = (words, id) => `<span class="odo" id="${id}"><span>${words.map(w => `<b>${txt(w)}</b>`).join('')}</span></span>`;
 const roll = (el, id, i) => { el.querySelector(`#${id} > span`).style.transform = `translateY(${-1.4 * i}em)`; };
 function countTo(node, target, ms = 1600, wait = 300) { // eases out over ms, after wait
