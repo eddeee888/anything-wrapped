@@ -52,7 +52,7 @@ Before you build anything, lay out the story and get the user's go-ahead.
    |---|------|-------|-------------|--------------|
    | 1 | Commits this year: 1,204 | Big number (ref. 0:04) | The number counts up on a full-bleed colour | A single striking figure hooks the viewer |
 
-   - **Stat:** the figure and its source note from step 1, or "editorial" for playful text.
+   - **Stat:** the figure and its source note from section 1, or "editorial" for playful text.
    - **Slide:** the reference slide type it reuses, with its timestamp.
    - **Description:** one short line on what the viewer sees.
    - **Why it works:** one short line on why this stat suits this slide and this place in the order, covering both the pacing (hook, build, peak, close) and the fit (lists for rankings, big numbers for totals).
