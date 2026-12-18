@@ -40,3 +40,21 @@ How the story moves: a screen recording of a story they like, or a shared URL of
 - Shared URL → fetch the page or screenshot it. A video site that won't download → ask for a screen recording or screenshots.
 - Note what you see: background, how text appears, pacing, list layouts, transitions, chrome (progress, buttons).
 - Copy the structure and feel only. Leave out the other product's logos, brand name, music and anything personal in the recording (names, notifications, contacts, songs).
+
+## 4. Plan before building
+
+Before you build anything, lay out the story and get the user's go-ahead.
+
+1. **Extract the slides from the reference wrap.** Go through the whole recording or URL and list every slide in order, intro and outro included. For each one, note its type (a big number, a top-5 list, a comparison, a personality or a summary card, for example), its layout, and how it comes in and goes out. Take timestamps or frame numbers so each slide can be found again.
+2. **Recommend an order.** Match the user's stats to those slide types and show the plan as one table:
+
+   | # | Stat | Slide | Description | Why it works |
+   |---|------|-------|-------------|--------------|
+   | 1 | Commits this year: 1,204 | Big number (ref. 0:04) | The number counts up on a full-bleed colour | A single striking figure hooks the viewer |
+
+   - **Stat:** the figure and its source note from step 1, or "editorial" for playful text.
+   - **Slide:** the reference slide type it reuses, with its timestamp.
+   - **Description:** one short line on what the viewer sees.
+   - **Why it works:** one short line on why this stat suits this slide and this place in the order, covering both the pacing (hook, build, peak, close) and the fit (lists for rankings, big numbers for totals).
+3. Under the table, list any stats you left out and any reference slides you didn't use, each with one line saying why.
+4. Wait for the user to approve or change the table before you generate the story.
