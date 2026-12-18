@@ -8,6 +8,8 @@ argument-hint: [stats source] [brand website or design system] [style video or U
 
 Turn any stats into a Wrapped-style story. It takes three inputs: the **stats** say what the story shows, the **brand style** says how it looks, and the **video style** says how it moves. How the story is built is up to you.
 
+Keep the stats (with their sources), brand values and style notes as data separate from the rendered output, so figures can be checked and text edited without rebuilding the design.
+
 Ask in one message for whichever of the three the user hasn't given.
 
 ## 1. Stats
