@@ -57,4 +57,6 @@ Before you build anything, lay out the story and get the user's go-ahead.
    - **Description:** one short line on what the viewer sees.
    - **Why it works:** one short line on why this stat suits this slide and this place in the order, covering both the pacing (hook, build, peak, close) and the fit (lists for rankings, big numbers for totals).
 3. Under the table, list any stats you left out and any reference slides you didn't use, each with one line saying why.
-4. Wait for the user to approve or change the table before you generate the story.
+4. Ask the user to approve the plan or suggest changes, and say what they can change: reorder rows, move a stat to another slide, add or drop a stat or a slide, or reword a description. They can say it in their own words, such as "swap 3 and 5" or "open with the streak instead".
+5. Apply their changes and show the whole updated table, marking the rows that changed. If a change breaks something, say so in one line and suggest a fix. Examples: a stat with no source, a slide type that doesn't fit the stat, or a weaker hook.
+6. Repeat until they approve. Generate the story only after that.
